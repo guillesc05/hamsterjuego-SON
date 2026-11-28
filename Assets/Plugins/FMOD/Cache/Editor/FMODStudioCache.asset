@@ -15,7 +15,7 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.bank
   Name: MainBank
   StudioPath: bank:/MainBank
-  lastModified: 639314103351639935
+  lastModified: 639314968855258229
   FileSizes: []
   Exists: 1
 --- !u!114 &-7417408788690532070
@@ -75,6 +75,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 10238
+--- !u!114 &-4865524955721631862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Engine/EngineProgress
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: EngineProgress
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 44008894
+    data2: 897668701
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92,16 +116,19 @@ MonoBehaviour:
   - {fileID: -8391741040232749367}
   EditorEvents:
   - {fileID: -4941158316455596692}
+  - {fileID: 8803924110458362993}
   EditorParameters: []
   MasterBanks:
   - {fileID: -8391741040232749367}
   StringsBanks:
   - {fileID: 6501119114210805562}
   cacheVersion: 131861
-  cacheTime: 639314103351644908
+  cacheTime: 639314968855328094
   SerializableEventsDict:
   - key: event:/Rolling
     index: 0
+  - key: event:/Engine
+    index: 1
 --- !u!114 &6501119114210805562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -117,8 +144,36 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.strings.bank
   Name: MainBank.strings
   StudioPath: bank:/MainBank.strings
-  lastModified: 639314103351644908
+  lastModified: 639314968855328094
   FileSizes:
   - Name: 
-    Value: 772
+    Value: 878
   Exists: 1
+--- !u!114 &8803924110458362993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Engine
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Engine
+  Guid:
+    Data1: 1837495073
+    Data2: 1184432403
+    Data3: 2010707347
+    Data4: -378570566
+  Banks:
+  - {fileID: -8391741040232749367}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -4865524955721631862}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 20668

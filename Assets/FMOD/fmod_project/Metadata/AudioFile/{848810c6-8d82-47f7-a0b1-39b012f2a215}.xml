@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{79eb349d-c1fd-4aa3-9732-f7c3f7ac3469}">
+	<object class="AudioFile" id="{848810c6-8d82-47f7-a0b1-39b012f2a215}">
 		<property name="assetPath">
-			<value>Engine/fireball3.mp3</value>
+			<value>Engine/fireball1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>48</value>
@@ -11,7 +11,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>2.04</value>
+			<value>0.64464583333333336</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{4f14b6bf-0861-4d90-be93-3e7c067ade2d}</destination>

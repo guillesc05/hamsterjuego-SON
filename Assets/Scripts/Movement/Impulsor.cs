@@ -45,13 +45,23 @@ public class Impulsor : MonoBehaviour
             _fuegote.SetActive(isPropelling);
     }
 
+    public float GetEngineProgress()
+    {
+        return _actualFuelTime / _impulseTime;
+    }
+
+    public bool IsJumping()
+    {
+        return _isJumping;
+    }
+
 
     private void FixedUpdate()
     {
         if (_isJumping && _haveFuel)
         {
             Impulse();
-
+            
             _actualFuelTime += Time.fixedDeltaTime;
             _haveFuel = _impulseTime > _actualFuelTime;
             if (_UI_fuel != null) _UI_fuel.SetFuelBar(_actualFuelTime);
