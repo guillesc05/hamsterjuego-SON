@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{f3c3f7b4-36c3-40ae-be00-09a9c693d7f8}">
 		<property name="assetPath">
-			<value>Rolling/metalic-surface.wav</value>
+			<value>Rolling/Materials/Metal/metalic-surface.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
