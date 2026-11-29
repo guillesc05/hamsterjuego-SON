@@ -7,8 +7,6 @@ public class UI_Fuel : MonoBehaviour
 {
     Slider _fuelUI;
     [SerializeField]
-    private float _lerpColorTime = 1.0f;
-    [SerializeField]
     GameObject _overheatIndicator;
     // Start is called before the first frame update
     void Start()

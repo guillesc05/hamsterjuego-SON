@@ -2,10 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class MovementComponent : MonoBehaviour
 {
     #region properties
+    public UnityEvent StartedMoving;
 
     [SerializeField]
     private float _strength = 200.0f;
@@ -27,6 +29,9 @@ public class MovementComponent : MonoBehaviour
     private ConstantForce2D _constantForce;
 
     private bool _isSticking = false;
+
+    private float _startMovingEventCooldown = 1.0f;
+    private float _countDown = 1.0f;
 
     #endregion
 
@@ -67,6 +72,13 @@ public class MovementComponent : MonoBehaviour
     {
         if(_moveDir.x != 0)
         {
+            // Yap
+            if(!IsMoving() && _countDown < 0)
+            {
+                StartedMoving.Invoke();
+                _countDown = _startMovingEventCooldown;
+            }
+
             Vector2 forceDir = _constantForce.force.normalized;
             (forceDir.x, forceDir.y) = (forceDir.y, forceDir.x);
 
@@ -83,6 +95,8 @@ public class MovementComponent : MonoBehaviour
             _rb.linearVelocity = new Vector2(Mathf.Clamp(_rb.linearVelocity.x, -_maxSpeed, _maxSpeed), _rb.linearVelocity.y); 
         }
     }
+
+    void Update() => _countDown -= Time.deltaTime;
 
     public void SetSticking(bool s) => _isSticking = s; 
 }

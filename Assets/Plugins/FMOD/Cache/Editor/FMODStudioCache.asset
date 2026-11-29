@@ -1,5 +1,32 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9099143521464638656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Voice
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Voice
+  Guid:
+    Data1: 184831712
+    Data2: 1307930777
+    Data3: 1391338920
+    Data4: -1211133807
+  Banks:
+  - {fileID: -8391741040232749367}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3000
 --- !u!114 &-8391741040232749367
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15,7 +42,7 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.bank
   Name: MainBank
   StudioPath: bank:/MainBank
-  lastModified: 639314968855258229
+  lastModified: 639315729129681134
   FileSizes: []
   Exists: 1
 --- !u!114 &-7417408788690532070
@@ -117,18 +144,21 @@ MonoBehaviour:
   EditorEvents:
   - {fileID: -4941158316455596692}
   - {fileID: 8803924110458362993}
+  - {fileID: -9099143521464638656}
   EditorParameters: []
   MasterBanks:
   - {fileID: -8391741040232749367}
   StringsBanks:
   - {fileID: 6501119114210805562}
   cacheVersion: 131861
-  cacheTime: 639314968855328094
+  cacheTime: 639315729129702505
   SerializableEventsDict:
   - key: event:/Rolling
     index: 0
   - key: event:/Engine
     index: 1
+  - key: event:/Voice
+    index: 2
 --- !u!114 &6501119114210805562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,10 +174,10 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.strings.bank
   Name: MainBank.strings
   StudioPath: bank:/MainBank.strings
-  lastModified: 639314968855328094
+  lastModified: 639315729129702505
   FileSizes:
   - Name: 
-    Value: 878
+    Value: 914
   Exists: 1
 --- !u!114 &8803924110458362993
 MonoBehaviour:

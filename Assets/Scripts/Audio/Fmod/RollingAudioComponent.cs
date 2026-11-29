@@ -2,7 +2,7 @@ using UnityEngine;
 using FMOD.Studio;
 using FMODUnity;
 
-public class RollingAudioEmitter : MonoBehaviour
+public class RollingAudioComponent : MonoBehaviour
 {
     [SerializeField]  private EventReference _movementEvent;
     [SerializeField] private string _parameterName = "Surface";
@@ -47,5 +47,11 @@ public class RollingAudioEmitter : MonoBehaviour
             _eventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             _isPlaying = false;
         }
+    }
+
+    void OnDestroy()
+    {
+        _eventInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+        _eventInstance.release();
     }
 }

@@ -1,7 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class PlayerFMODComponent : MonoBehaviour
+public class RocketAudioComponent : MonoBehaviour
 {
 
     [SerializeField] private FMODUnity.EventReference engineEvent;
