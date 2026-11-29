@@ -5,47 +5,54 @@ using FMODUnity;
 public class RollingAudioComponent : MonoBehaviour
 {
     [SerializeField]  private EventReference _movementEvent;
-    [SerializeField] private string _parameterName = "Surface";
+    [SerializeField] private string _surfaceParameter = "Surface";
+    [SerializeField] private string _rollingParameter = "Rolling";
     [SerializeField] private GroundDetector _groundDetector;
     [SerializeField] private MovementComponent _movementComponent;
 
     private EventInstance _eventInstance;
     private SurfaceType _currentSurface = SurfaceType.Invalid;
-    private bool _isPlaying;
+    private bool _isPlaying = false;
 
     void Start()
     {
         // Initialize the movement event as an instance
         _eventInstance = RuntimeManager.CreateInstance(_movementEvent);
         RuntimeManager.AttachInstanceToGameObject(_eventInstance, gameObject);
+        _eventInstance.start();
     }
 
     void Update()
     {
         bool grounded = _groundDetector.IsGrounded();
 
-        // Update the surface while grounded
         if (grounded)
         {
             SurfaceType surface = _groundDetector.GetGroundSurface();
-            if (surface != SurfaceType.Invalid && surface != _currentSurface)
+            if (surface != _currentSurface)
             {
                 _currentSurface = surface;
-                _eventInstance.setParameterByNameWithLabel(_parameterName, surface.ToString());
+                Debug.Log($"Surface set to: {surface.ToString()}");
+                _eventInstance.setParameterByNameWithLabel(_surfaceParameter, surface.ToString());
             }
+
+            _eventInstance.setParameterByNameWithLabel(
+                _rollingParameter, 
+                _movementComponent.IsMoving() ? "True" : "False"
+            );
         }
 
         bool shouldPlay = grounded && _movementComponent.IsMoving();
-
-        if (shouldPlay && !_isPlaying)
+        if(shouldPlay && !_isPlaying)
         {
-            _eventInstance.start();
             _isPlaying = true;
+            _eventInstance.setParameterByNameWithLabel( _rollingParameter, "True");
         }
-        else if (!shouldPlay && _isPlaying)
+
+        else if(!shouldPlay && _isPlaying)
         {
-            _eventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             _isPlaying = false;
+            _eventInstance.setParameterByNameWithLabel( _rollingParameter, "False");
         }
     }
 
