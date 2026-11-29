@@ -7714,6 +7714,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6565184717736063383, guid: 8c8855c1e96a7a54e982c97d41c9b8c5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1889794598}
+    - targetCorrespondingSourceObject: {fileID: 6565184717736063383, guid: 8c8855c1e96a7a54e982c97d41c9b8c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1889794617}
   m_SourcePrefab: {fileID: 100100000, guid: 8c8855c1e96a7a54e982c97d41c9b8c5, type: 3}
 --- !u!1 &1889794597 stripped
 GameObject:
@@ -7764,6 +7767,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ec326ec5607aff429b95d5cf6b81263, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &1889794617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1889794597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ea9aeab60e2764f8bc112ef0e04ffcf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HamsterVoiceComponent
+  _movementEvent:
+    Guid:
+      Data1: 184831712
+      Data2: 1307930777
+      Data3: 1391338920
+      Data4: -1211133807
+    Path: event:/Voice
+  _soundChance: 0.2
+  movementComponent: {fileID: 1889794605}
 --- !u!1001 &1890742395
 PrefabInstance:
   m_ObjectHideFlags: 0
