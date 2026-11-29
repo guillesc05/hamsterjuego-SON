@@ -259,6 +259,7 @@ GameObject:
   - component: {fileID: 8731038827389784226}
   - component: {fileID: -8985103906750821260}
   - component: {fileID: 5778080182028532046}
+  - component: {fileID: 2215553721947783429}
   m_Layer: 0
   m_Name: Hamster
   m_TagString: Untagged
@@ -470,6 +471,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ec326ec5607aff429b95d5cf6b81263, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  StartedMoving:
+    m_PersistentCalls:
+      m_Calls: []
   _strength: 200
   _airStrength: 100
   _maxSpeed: 400
@@ -584,3 +588,25 @@ MonoBehaviour:
       Data4: -378570566
     Path: event:/Engine
   engine: {fileID: 2613895302226261362}
+--- !u!114 &2215553721947783429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6565184717736063383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9c6e93867a5573339177923faddd8bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicComponent
+  JazzMusicHeight: 100
+  OutsideMusicHeight: 100
+  SpaceMusicHeight: 100
+  musicEvent:
+    Guid:
+      Data1: -467999213
+      Data2: 1323386481
+      Data3: 1472933507
+      Data4: -1132106568
+    Path: event:/Music

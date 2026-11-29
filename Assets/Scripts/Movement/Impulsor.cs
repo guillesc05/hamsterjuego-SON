@@ -50,9 +50,9 @@ public class Impulsor : MonoBehaviour
         return _actualFuelTime / _impulseTime;
     }
 
-    public bool IsJumping()
+    public bool EngineEnabled()
     {
-        return _isJumping;
+        return _fuegote.activeSelf;
     }
 
 

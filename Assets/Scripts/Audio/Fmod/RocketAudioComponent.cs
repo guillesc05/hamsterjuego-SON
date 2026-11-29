@@ -1,3 +1,4 @@
+using System;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -19,13 +20,13 @@ public class RocketAudioComponent : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!engine.IsJumping())
-        {
-            if (engine.GetEngineProgress() < 1){
-                engineEventInstance.setParameterByName("EngineProgress", 0);
-            }
+        if(engine.EngineEnabled() || engine.GetEngineProgress() >= 1) {
+            engineEventInstance.setParameterByName("EngineProgress", Math.Clamp(engine.GetEngineProgress(), 0.1f, 1.1f));
         }
-        if(engine.IsJumping()) engineEventInstance.setParameterByName("EngineProgress", engine.GetEngineProgress());
+        else
+        {
+            engineEventInstance.setParameterByName("EngineProgress", 0);
+        }
     }
 
     private void OnDestroy()
