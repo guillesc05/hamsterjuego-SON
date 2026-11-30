@@ -36,14 +36,7 @@ public class GroundDetector : MonoBehaviour
             if (!hit) continue;
 
             _isGrounded = true;
-            switch(hit.collider.tag)
-            {
-                case "Wooden":    _currentSurface = SurfaceType.Wood;      break;
-                case "Metallic":  _currentSurface = SurfaceType.Metal;     break;
-                case "Plastic":   _currentSurface = SurfaceType.Plastic;   break;
-                case "Cardboard": _currentSurface = SurfaceType.Cardboard; break;
-                default:          _currentSurface = SurfaceType.Invalid;   break;
-            }
+            _currentSurface = SurfaceFromString(hit.collider.tag);
             return;
         }
     }
@@ -64,6 +57,18 @@ public class GroundDetector : MonoBehaviour
     {
         float unit = _width / _rays;
         for(int i = 0; i <= _rays; ++i) Debug.DrawRay(new Vector2(transform.position.x - (_width / 2) + unit * i, transform.position.y), Vector2.down * _distance, Color.red);
+    }
+
+    public static SurfaceType SurfaceFromString(string s)
+    {
+        switch(s)
+        {
+            case "Wooden": return SurfaceType.Wood;
+            case "Metallic": return SurfaceType.Metal;
+            case "Plastic": return SurfaceType.Plastic;
+            case "Cardboard": return SurfaceType.Cardboard;
+            default: return SurfaceType.Invalid;
+        }
     }
 }
 

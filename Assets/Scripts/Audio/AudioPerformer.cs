@@ -80,9 +80,7 @@ public class AudioPerformer : MonoBehaviour
         {
 
             double sourceLength = (double)audioSource.clip.samples / audioSource.clip.frequency;
-            Debug.Log(audioSource.clip.name + " Volume: " + audioSource.volume + ", fadeIn: " + fadeIn);
             yield return new WaitForSeconds((float) sourceLength - time);
-            Debug.Log(audioSource.clip.name + " Volume: " + audioSource.volume + ", fadeIn: " + fadeIn);
 
         }
 

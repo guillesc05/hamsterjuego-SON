@@ -32,7 +32,6 @@ public class RollingAudioComponent : MonoBehaviour
             if (surface != _currentSurface)
             {
                 _currentSurface = surface;
-                Debug.Log($"Surface set to: {surface.ToString()}");
                 _eventInstance.setParameterByNameWithLabel(_surfaceParameter, surface.ToString());
             }
 
