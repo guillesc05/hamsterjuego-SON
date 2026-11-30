@@ -7,6 +7,10 @@ public class BonkAudioComponent : MonoBehaviour
     [SerializeField] private EventReference _bonkEvent;
     [SerializeField] private uint _numEvents = 5;
     [SerializeField] private string _surfaceParameter = "Surface";
+    [SerializeField] private string _forceParameter = "Force";
+
+    [SerializeField] private float _minForce = 0f;
+    [SerializeField] private float _maxForce = 50f;
     private EventInstance[] _eventInstances;
 
     private uint _freeEvent = 0;
@@ -25,13 +29,17 @@ public class BonkAudioComponent : MonoBehaviour
     void OnCollisionEnter(Collision other)
     {
         SurfaceType surface = GroundDetector.SurfaceFromString(other.gameObject.tag);
-        PlaySurfaceSound(surface);
+        float force = other.thisLinearVelocity.magnitude;
+        force = Mathf.Clamp(force, _minForce, _maxForce);
+        force = (force - _minForce) / (_maxForce - _minForce);
+        PlayBonkSound(surface, force);
     }
 
-    private void PlaySurfaceSound(SurfaceType surface)
+    private void PlayBonkSound(SurfaceType surface, float force)
     {
         EventInstance freeInstance = _eventInstances[_freeEvent];
-        freeInstance.setParameterByNameWithLabel(_surfaceParameter, surface.ToString());
+        freeInstance.setParameterByName(_surfaceParameter, force);
+        freeInstance.setParameterByNameWithLabel(_forceParameter, force.ToString());
         freeInstance.start();
 
         _freeEvent = (_freeEvent++) % _numEvents;
