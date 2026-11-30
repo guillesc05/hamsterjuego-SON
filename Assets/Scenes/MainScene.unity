@@ -7769,7 +7769,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1889794597}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa656eaca627ed5dea5658153b313b9a, type: 3}
   m_Name: 
@@ -7835,20 +7835,23 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1889794597}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a02323be6eec3b9c1907f0508885f093, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BonkAudioComponent
   _bonkEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
+      Data1: 744382203
+      Data2: 1215116993
+      Data3: -86709110
+      Data4: -1260372469
     Path: event:/Bonk
-  _numEvents: 5
+  _numEvents: 10
   _surfaceParameter: Surface
+  _forceParameter: Force
+  _minForce: 0
+  _maxForce: 0.5
 --- !u!1001 &1890742395
 PrefabInstance:
   m_ObjectHideFlags: 0
