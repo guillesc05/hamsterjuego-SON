@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{57071f69-a2d6-48a1-ae28-1a8638625167}">
+		<property name="assetPath">
+			<value>plastic3.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>24</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.78591666666666671</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{4f14b6bf-0861-4d90-be93-3e7c067ade2d}</destination>
+		</relationship>
+	</object>
+</objects>

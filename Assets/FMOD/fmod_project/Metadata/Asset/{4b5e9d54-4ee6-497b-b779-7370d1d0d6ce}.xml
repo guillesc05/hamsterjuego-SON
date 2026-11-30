@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="EncodableAsset" id="{4b5e9d54-4ee6-497b-b779-7370d1d0d6ce}">
 		<property name="assetPath">
-			<value>Rolling/Materials/</value>
+			<value>Bonk/Materials/</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{4f14b6bf-0861-4d90-be93-3e7c067ade2d}</destination>

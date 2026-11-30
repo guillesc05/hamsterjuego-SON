@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{0c67d726-2af6-4b9a-bf31-29f6a26dd188}">
 		<property name="assetPath">
-			<value>Rolling/rolling-bottle-loop.wav</value>
+			<value>Bonk/rolling-bottle-loop.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

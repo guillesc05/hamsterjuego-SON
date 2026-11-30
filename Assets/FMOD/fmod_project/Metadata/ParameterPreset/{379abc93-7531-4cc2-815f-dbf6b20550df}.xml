@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{379abc93-7531-4cc2-815f-dbf6b20550df}">
+		<property name="name">
+			<value>Force</value>
+		</property>
+		<relationship name="folder">
+			<destination>{8548d4c4-21f3-4878-acfe-2c9666898d12}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{27a91342-3557-4b82-a07e-7dbe2a9be552}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{27a91342-3557-4b82-a07e-7dbe2a9be552}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
