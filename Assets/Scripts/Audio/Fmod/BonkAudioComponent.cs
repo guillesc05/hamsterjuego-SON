@@ -20,26 +20,27 @@ public class BonkAudioComponent : MonoBehaviour
         _eventInstances = new EventInstance[_numEvents];
         for(int i = 0; i < _numEvents; ++i)
         {
-            EventInstance instance = RuntimeManager.CreateInstance(_bonkEvent);
-            _eventInstances[i] = instance;
-            RuntimeManager.AttachInstanceToGameObject(instance, gameObject);
+            _eventInstances[i] = RuntimeManager.CreateInstance(_bonkEvent);
+            RuntimeManager.AttachInstanceToGameObject(_eventInstances[i], gameObject);
         }
     }
 
-    void OnCollisionEnter(Collision other)
+    public void OnCollisionEnter2D(Collision2D other)
     {
         SurfaceType surface = GroundDetector.SurfaceFromString(other.gameObject.tag);
-        float force = other.thisLinearVelocity.magnitude;
+
+        float force = other.relativeVelocity.magnitude;
         force = Mathf.Clamp(force, _minForce, _maxForce);
         force = (force - _minForce) / (_maxForce - _minForce);
+
         PlayBonkSound(surface, force);
     }
 
     private void PlayBonkSound(SurfaceType surface, float force)
     {
         EventInstance freeInstance = _eventInstances[_freeEvent];
-        freeInstance.setParameterByName(_surfaceParameter, force);
-        freeInstance.setParameterByNameWithLabel(_forceParameter, force.ToString());
+        freeInstance.setParameterByName(_forceParameter, force);
+        freeInstance.setParameterByNameWithLabel(_surfaceParameter, surface.ToString());
         freeInstance.start();
 
         _freeEvent = (_freeEvent++) % _numEvents;
