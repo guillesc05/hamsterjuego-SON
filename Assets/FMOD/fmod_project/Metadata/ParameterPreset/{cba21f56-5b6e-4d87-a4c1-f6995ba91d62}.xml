@@ -16,7 +16,7 @@
 			<value>2</value>
 		</property>
 		<property name="maximum">
-			<value>5</value>
+			<value>6</value>
 		</property>
 		<property name="enumerationLabels">
 			<value>Metal</value>
@@ -24,6 +24,7 @@
 			<value>Wood</value>
 			<value>Cardboard</value>
 			<value>Invalid</value>
+			<value>Cloud</value>
 		</property>
 		<property name="isGlobal">
 			<value>true</value>
