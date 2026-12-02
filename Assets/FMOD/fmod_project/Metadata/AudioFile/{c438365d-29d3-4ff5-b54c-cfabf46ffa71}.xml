@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{c438365d-29d3-4ff5-b54c-cfabf46ffa71}">
 		<property name="assetPath">
-			<value>cardboard4.wav</value>
+			<value>Bonk/Materials/Cardboard/cardboard4.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>24</value>

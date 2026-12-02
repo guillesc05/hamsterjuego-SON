@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{d238c38f-14b4-4e00-91b8-e064c3a171bd}">
+		<property name="assetPath">
+			<value>Rolling/plastic/plastic-surface-4.wav.meta</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{4f14b6bf-0861-4d90-be93-3e7c067ade2d}</destination>
+		</relationship>
+	</object>
+</objects>

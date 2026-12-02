@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{1de01d7e-1e13-4bde-8415-13018a4798c1}">
 		<property name="assetPath">
-			<value>plastic2.wav</value>
+			<value>Bonk/Materials/Plastic/plastic2.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>24</value>
