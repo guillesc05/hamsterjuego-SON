@@ -7769,7 +7769,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1889794597}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa656eaca627ed5dea5658153b313b9a, type: 3}
   m_Name: 
@@ -7847,7 +7847,6 @@ MonoBehaviour:
       Data3: -86709110
       Data4: -1260372469
     Path: event:/Bonk
-  _numEvents: 10
   _surfaceParameter: Surface
   _forceParameter: Force
   _minForce: 0

@@ -8,6 +8,7 @@ TagManager:
   - Metallic
   - Plastic
   - Cardboard
+  - Cloud
   layers:
   - Default
   - TransparentFX

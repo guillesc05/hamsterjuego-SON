@@ -42,8 +42,62 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.bank
   Name: MainBank
   StudioPath: bank:/MainBank
-  lastModified: 639316629344121196
+  lastModified: 639319831225935196
   FileSizes: []
+  Exists: 1
+--- !u!114 &-7021391296635463958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Rolling/Speed
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: Speed
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 4140529148
+    data2: 2936672146
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-6981294753406716863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Rolling/Surface
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: Surface
+  StudioPath: 
+  Min: 0
+  Max: 5
+  Default: 2
+  ID:
+    data1: 4112942475
+    data2: 1767466143
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Metal
+  - Plastic
+  - Wood
+  - Cardboard
+  - Invalid
+  - Cloud
   Exists: 1
 --- !u!114 &-4865524955721631862
 MonoBehaviour:
@@ -96,6 +150,35 @@ MonoBehaviour:
   - Outside
   - Space
   Exists: 1
+--- !u!114 &-831791888891546474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Rolling
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Rolling
+  Guid:
+    Data1: -246654424
+    Data2: 1326078234
+    Data3: 1774548109
+    Data4: 1593027221
+  Banks:
+  - {fileID: -8391741040232749367}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -7021391296635463958}
+  - {fileID: -6981294753406716863}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 17136
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -116,13 +199,14 @@ MonoBehaviour:
   - {fileID: -9099143521464638656}
   - {fileID: 3602728776096388151}
   - {fileID: 1721466173059980746}
+  - {fileID: -831791888891546474}
   EditorParameters: []
   MasterBanks:
   - {fileID: -8391741040232749367}
   StringsBanks:
   - {fileID: 6501119114210805562}
   cacheVersion: 131861
-  cacheTime: 639316629344149845
+  cacheTime: 639319831230512812
   SerializableEventsDict:
   - key: event:/Engine
     index: 0
@@ -132,6 +216,8 @@ MonoBehaviour:
     index: 2
   - key: event:/Bonk
     index: 3
+  - key: event:/Rolling
+    index: 4
 --- !u!114 &1721466173059980746
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -204,10 +290,10 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.strings.bank
   Name: MainBank.strings
   StudioPath: bank:/MainBank.strings
-  lastModified: 639316629344149845
+  lastModified: 639319831230512812
   FileSizes:
   - Name: 
-    Value: 1018
+    Value: 1104
   Exists: 1
 --- !u!114 &6986004274130840299
 MonoBehaviour:
@@ -248,7 +334,7 @@ MonoBehaviour:
   Name: Surface
   StudioPath: 
   Min: 0
-  Max: 4
+  Max: 5
   Default: 2
   ID:
     data1: 4112942475
@@ -261,6 +347,7 @@ MonoBehaviour:
   - Wood
   - Cardboard
   - Invalid
+  - Cloud
   Exists: 1
 --- !u!114 &8803924110458362993
 MonoBehaviour:
