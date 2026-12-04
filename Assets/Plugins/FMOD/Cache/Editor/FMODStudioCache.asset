@@ -42,7 +42,7 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.bank
   Name: MainBank
   StudioPath: bank:/MainBank
-  lastModified: 639319831225935196
+  lastModified: 639319854827312856
   FileSizes: []
   Exists: 1
 --- !u!114 &-7021391296635463958
@@ -206,7 +206,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 6501119114210805562}
   cacheVersion: 131861
-  cacheTime: 639319831230512812
+  cacheTime: 639319854827453200
   SerializableEventsDict:
   - key: event:/Engine
     index: 0
@@ -290,7 +290,7 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.strings.bank
   Name: MainBank.strings
   StudioPath: bank:/MainBank.strings
-  lastModified: 639319831230512812
+  lastModified: 639319854827453200
   FileSizes:
   - Name: 
     Value: 1104

@@ -19,7 +19,6 @@ public class BonkAudioComponent : MonoBehaviour
     public void OnCollisionEnter2D(Collision2D other)
     {
         SurfaceType surface = GroundDetector.SurfaceFromString(other.gameObject.tag);
-        Debug.Log(surface.ToString());
 
         float force = other.relativeVelocity.magnitude;
         force = Mathf.Clamp(force, _minForce, _maxForce);

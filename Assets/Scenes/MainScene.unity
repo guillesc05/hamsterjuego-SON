@@ -7776,10 +7776,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RollingAudioEmitter
   _movementEvent:
     Guid:
-      Data1: 744382203
-      Data2: 1215116993
-      Data3: -86709110
-      Data4: -1260372469
+      Data1: -246654424
+      Data2: 1326078234
+      Data3: 1774548109
+      Data4: 1593027221
     Path: event:/Rolling
   _surfaceParameter: Surface
   _rollingParameter: Rolling

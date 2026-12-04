@@ -96,6 +96,11 @@ public class MovementComponent : MonoBehaviour
         }
     }
 
+    public float getSpeed()
+    {
+        return _rb.linearVelocity.magnitude;
+    }
+
     void Update() => _countDown -= Time.deltaTime;
 
     public void SetSticking(bool s) => _isSticking = s; 

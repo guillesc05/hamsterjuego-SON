@@ -6,13 +6,14 @@ public class RollingAudioComponent : MonoBehaviour
 {
     [SerializeField]  private EventReference _movementEvent;
     [SerializeField] private string _surfaceParameter = "Surface";
-    [SerializeField] private string _rollingParameter = "Rolling";
+    [SerializeField] private string _speedParameter = "Speed";
+
+    [SerializeField] private float maxSpeed = 7;
+    [SerializeField] private float minSpeed = 1;
     [SerializeField] private GroundDetector _groundDetector;
     [SerializeField] private MovementComponent _movementComponent;
 
     private EventInstance _eventInstance;
-    private SurfaceType _currentSurface = SurfaceType.Invalid;
-    private bool _isPlaying = false;
 
     void Start()
     {
@@ -29,30 +30,17 @@ public class RollingAudioComponent : MonoBehaviour
         if (grounded)
         {
             SurfaceType surface = _groundDetector.GetGroundSurface();
-            if (surface != _currentSurface)
-            {
-                _currentSurface = surface;
-                _eventInstance.setParameterByNameWithLabel(_surfaceParameter, surface.ToString());
-            }
+            
+            float speed = _movementComponent.getSpeed();
 
-            _eventInstance.setParameterByNameWithLabel(
-                _rollingParameter, 
-                _movementComponent.IsMoving() ? "True" : "False"
-            );
+            speed = (speed - minSpeed)/(maxSpeed-minSpeed);
+            Debug.Log(speed);
+
+            _eventInstance.setParameterByName(_speedParameter, speed);
+            _eventInstance.setParameterByNameWithLabel(_surfaceParameter, surface.ToString());
         }
 
-        bool shouldPlay = grounded && _movementComponent.IsMoving();
-        if(shouldPlay && !_isPlaying)
-        {
-            _isPlaying = true;
-            _eventInstance.setParameterByNameWithLabel( _rollingParameter, "True");
-        }
-
-        else if(!shouldPlay && _isPlaying)
-        {
-            _isPlaying = false;
-            _eventInstance.setParameterByNameWithLabel( _rollingParameter, "False");
-        }
+        else _eventInstance.setParameterByName(_speedParameter, 0);
     }
 
     void OnDestroy()
