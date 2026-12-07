@@ -42,7 +42,7 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.bank
   Name: MainBank
   StudioPath: bank:/MainBank
-  lastModified: 639319854827312856
+  lastModified: 639322482785293764
   FileSizes: []
   Exists: 1
 --- !u!114 &-7021391296635463958
@@ -84,7 +84,7 @@ MonoBehaviour:
   Name: Surface
   StudioPath: 
   Min: 0
-  Max: 5
+  Max: 6
   Default: 2
   ID:
     data1: 4112942475
@@ -98,6 +98,7 @@ MonoBehaviour:
   - Cardboard
   - Invalid
   - Cloud
+  - Balloon
   Exists: 1
 --- !u!114 &-4865524955721631862
 MonoBehaviour:
@@ -206,7 +207,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 6501119114210805562}
   cacheVersion: 131861
-  cacheTime: 639319854827453200
+  cacheTime: 639322482785374106
   SerializableEventsDict:
   - key: event:/Engine
     index: 0
@@ -290,7 +291,7 @@ MonoBehaviour:
   Path: Assets/FMOD/fmod_project/Build/Desktop/MainBank.strings.bank
   Name: MainBank.strings
   StudioPath: bank:/MainBank.strings
-  lastModified: 639319854827453200
+  lastModified: 639322482785374106
   FileSizes:
   - Name: 
     Value: 1104
@@ -334,7 +335,7 @@ MonoBehaviour:
   Name: Surface
   StudioPath: 
   Min: 0
-  Max: 5
+  Max: 6
   Default: 2
   ID:
     data1: 4112942475
@@ -348,6 +349,7 @@ MonoBehaviour:
   - Cardboard
   - Invalid
   - Cloud
+  - Balloon
   Exists: 1
 --- !u!114 &8803924110458362993
 MonoBehaviour:

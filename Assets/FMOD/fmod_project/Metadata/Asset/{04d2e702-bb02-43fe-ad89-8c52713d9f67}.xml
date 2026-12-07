@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{04d2e702-bb02-43fe-ad89-8c52713d9f67}">
+		<property name="assetPath">
+			<value>Rolling/Balloon/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{4f14b6bf-0861-4d90-be93-3e7c067ade2d}</destination>
+		</relationship>
+	</object>
+</objects>

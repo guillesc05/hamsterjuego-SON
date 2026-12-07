@@ -31,6 +31,7 @@
 			<destination>{bd5e0554-9f97-4da7-9a4c-9052fa95165c}</destination>
 			<destination>{58e6324a-91f5-4b03-96bd-e866f53aa747}</destination>
 			<destination>{a18db70a-3b3a-4af4-8753-063136a31f55}</destination>
+			<destination>{722ed08f-6e8f-43a1-a665-bc2acab60353}</destination>
 		</relationship>
 		<relationship name="timeline">
 			<destination>{0eafd0a1-36fb-4629-9165-bc0e3ac12b7b}</destination>
@@ -109,6 +110,14 @@
 			<destination>{ec255049-4a0d-4b14-a8c5-ac98f68b49b3}</destination>
 		</relationship>
 	</object>
+	<object class="GroupTrack" id="{722ed08f-6e8f-43a1-a665-bc2acab60353}">
+		<relationship name="modules">
+			<destination>{fb0fc8d3-4856-42f3-ada3-91492a1a882c}</destination>
+		</relationship>
+		<relationship name="mixerGroup">
+			<destination>{ea1cd5a1-4f3e-45a4-b320-9881a0f5907f}</destination>
+		</relationship>
+	</object>
 	<object class="Timeline" id="{0eafd0a1-36fb-4629-9165-bc0e3ac12b7b}">
 		<relationship name="modules">
 			<destination>{040b6a31-ffd2-4eb2-9035-ca2a3e15cfde}</destination>
@@ -116,6 +125,7 @@
 			<destination>{23c4ad8a-32f6-402c-bcc4-6b9ccb39b1d3}</destination>
 			<destination>{edbc95a4-d1bd-410b-8afa-5e8ac8f9bb0d}</destination>
 			<destination>{e0d72697-4c93-4092-ace3-260a5495b10e}</destination>
+			<destination>{fb0fc8d3-4856-42f3-ada3-91492a1a882c}</destination>
 		</relationship>
 	</object>
 	<object class="ParameterProxy" id="{3583f13c-7123-448e-8944-2d9e1385d70d}">
@@ -298,6 +308,34 @@
 		</relationship>
 		<relationship name="panner">
 			<destination>{706494e7-aff0-4361-aa4a-063a6bad8a35}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{85a199fe-3946-4d46-bbf4-f252f0642b83}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{fb0fc8d3-4856-42f3-ada3-91492a1a882c}">
+		<property name="length">
+			<value>0.4179591836734694</value>
+		</property>
+		<relationship name="triggerConditions">
+			<destination>{25b42ee5-bab8-4e00-ab7b-e7bf3fbc32b5}</destination>
+		</relationship>
+		<relationship name="audioFile">
+			<destination>{0da95356-deff-4da8-b5f0-96cbd4f44dc6}</destination>
+		</relationship>
+	</object>
+	<object class="EventMixerGroup" id="{ea1cd5a1-4f3e-45a4-b320-9881a0f5907f}">
+		<property name="volume">
+			<value>10</value>
+		</property>
+		<property name="name">
+			<value>Balloon</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{29320424-0b72-4df7-aa78-1061aeb07f95}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{039f3d8a-817c-4219-88ff-95a5b5b57559}</destination>
 		</relationship>
 		<relationship name="output">
 			<destination>{85a199fe-3946-4d46-bbf4-f252f0642b83}</destination>
@@ -514,6 +552,23 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{706494e7-aff0-4361-aa4a-063a6bad8a35}" />
+	<object class="ParameterCondition" id="{25b42ee5-bab8-4e00-ab7b-e7bf3fbc32b5}">
+		<property name="minimum">
+			<value>6</value>
+		</property>
+		<property name="maximum">
+			<value>6</value>
+		</property>
+		<relationship name="parameter">
+			<destination>{5ef749e9-aeea-40a6-8403-e84b6d35f600}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{29320424-0b72-4df7-aa78-1061aeb07f95}">
+		<relationship name="effects">
+			<destination>{a362b72d-cc36-4ae9-a246-d9e510f118f4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{039f3d8a-817c-4219-88ff-95a5b5b57559}" />
 	<object class="AutomationCurve" id="{f24362f6-2a0a-4f15-9f37-c3cc03e34734}">
 		<relationship name="parameter">
 			<destination>{27a91342-3557-4b82-a07e-7dbe2a9be552}</destination>
@@ -529,6 +584,7 @@
 	<object class="MixerBusFader" id="{31e27dc5-365e-47b5-8a92-857f4cdb83f6}" />
 	<object class="MixerBusFader" id="{705423e2-1702-4ba8-830c-94b248dc0b15}" />
 	<object class="MixerBusFader" id="{c5a7d666-deb3-4962-9347-4a86ff90fb70}" />
+	<object class="MixerBusFader" id="{a362b72d-cc36-4ae9-a246-d9e510f118f4}" />
 	<object class="AutomationPoint" id="{f443bc51-7753-44aa-bcb6-624f32380eaf}">
 		<property name="position">
 			<value>0</value>

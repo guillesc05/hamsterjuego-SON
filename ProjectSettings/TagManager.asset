@@ -9,6 +9,7 @@ TagManager:
   - Plastic
   - Cardboard
   - Cloud
+  - Balloon
   layers:
   - Default
   - TransparentFX

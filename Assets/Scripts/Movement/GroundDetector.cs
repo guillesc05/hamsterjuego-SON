@@ -68,6 +68,7 @@ public class GroundDetector : MonoBehaviour
             case "Plastic": return SurfaceType.Plastic;
             case "Cardboard": return SurfaceType.Cardboard;
             case "Cloud": return SurfaceType.Cloud;
+            case "Balloon" : return SurfaceType.Balloon;
             default: return SurfaceType.Invalid;
         }
     }
@@ -80,5 +81,6 @@ public enum SurfaceType
     Plastic,
     Cardboard,
     Invalid,
-    Cloud
+    Cloud,
+    Balloon
 }

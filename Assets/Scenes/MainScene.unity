@@ -7782,7 +7782,9 @@ MonoBehaviour:
       Data4: 1593027221
     Path: event:/Rolling
   _surfaceParameter: Surface
-  _rollingParameter: Rolling
+  _speedParameter: Speed
+  maxSpeed: 7
+  minSpeed: 1
   _groundDetector: {fileID: 1889794602}
   _movementComponent: {fileID: 1889794605}
 --- !u!114 &1889794602 stripped
